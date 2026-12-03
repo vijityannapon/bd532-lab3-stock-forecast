@@ -1,29 +1,29 @@
 {
- "n_matured": 480,
- "coverage_all": 0.773,
+ "n_matured": 530,
+ "coverage_all": 0.787,
  "interval_level": 0.8,
  "by_horizon": [
   {
    "h": 1,
-   "n": 90,
+   "n": 100,
    "test_model_err": 1.3088,
    "test_coverage": 0.7772,
-   "model_err": 1.822,
-   "naive_err": 1.801,
-   "coverage": 0.733,
-   "direction_acc": 0.378,
+   "model_err": 1.733,
+   "naive_err": 1.713,
+   "coverage": 0.76,
+   "direction_acc": 0.39,
    "skill_vs_naive": -1.17
   },
   {
    "h": 2,
-   "n": 80,
+   "n": 90,
    "test_model_err": 1.9097,
    "test_coverage": 0.782,
-   "model_err": 2.831,
-   "naive_err": 2.709,
-   "coverage": 0.738,
-   "direction_acc": 0.275,
-   "skill_vs_naive": -4.5
+   "model_err": 2.677,
+   "naive_err": 2.558,
+   "coverage": 0.756,
+   "direction_acc": 0.278,
+   "skill_vs_naive": -4.65
   },
   {
    "h": 3,
@@ -38,36 +38,36 @@
   },
   {
    "h": 4,
-   "n": 70,
+   "n": 80,
    "test_model_err": 2.7264,
    "test_coverage": 0.7984,
-   "model_err": 3.738,
-   "naive_err": 3.609,
-   "coverage": 0.757,
-   "direction_acc": 0.371,
-   "skill_vs_naive": -3.57
+   "model_err": 3.696,
+   "naive_err": 3.587,
+   "coverage": 0.762,
+   "direction_acc": 0.388,
+   "skill_vs_naive": -3.04
   },
   {
    "h": 5,
-   "n": 60,
+   "n": 70,
    "test_model_err": 3.0629,
    "test_coverage": 0.7988,
-   "model_err": 3.808,
-   "naive_err": 3.669,
-   "coverage": 0.75,
-   "direction_acc": 0.333,
-   "skill_vs_naive": -3.79
+   "model_err": 3.718,
+   "naive_err": 3.603,
+   "coverage": 0.771,
+   "direction_acc": 0.357,
+   "skill_vs_naive": -3.19
   },
   {
    "h": 6,
-   "n": 50,
+   "n": 60,
    "test_model_err": 3.3607,
    "test_coverage": 0.7964,
-   "model_err": 3.225,
-   "naive_err": 3.031,
-   "coverage": 0.86,
-   "direction_acc": 0.34,
-   "skill_vs_naive": -6.4
+   "model_err": 3.162,
+   "naive_err": 3.02,
+   "coverage": 0.883,
+   "direction_acc": 0.367,
+   "skill_vs_naive": -4.7
   },
   {
    "h": 7,
@@ -82,5 +82,5 @@
   }
  ],
  "alerts": [],
- "updated_at": "2026-12-02T10:59:31+00:00"
+ "updated_at": "2026-12-03T15:08:28+00:00"
 }
