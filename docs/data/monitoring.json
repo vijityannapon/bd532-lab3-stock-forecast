@@ -1,18 +1,18 @@
 {
- "n_matured": 740,
- "coverage_all": 0.818,
+ "n_matured": 790,
+ "coverage_all": 0.824,
  "interval_level": 0.8,
  "by_horizon": [
   {
    "h": 1,
-   "n": 120,
+   "n": 130,
    "test_model_err": 1.3088,
    "test_coverage": 0.7772,
-   "model_err": 1.706,
-   "naive_err": 1.682,
-   "coverage": 0.783,
-   "direction_acc": 0.375,
-   "skill_vs_naive": -1.43
+   "model_err": 1.657,
+   "naive_err": 1.635,
+   "coverage": 0.792,
+   "direction_acc": 0.369,
+   "skill_vs_naive": -1.35
   },
   {
    "h": 2,
@@ -38,49 +38,49 @@
   },
   {
    "h": 4,
-   "n": 110,
+   "n": 120,
    "test_model_err": 2.7264,
    "test_coverage": 0.7984,
-   "model_err": 3.659,
-   "naive_err": 3.506,
-   "coverage": 0.791,
-   "direction_acc": 0.355,
+   "model_err": 3.587,
+   "naive_err": 3.437,
+   "coverage": 0.8,
+   "direction_acc": 0.367,
    "skill_vs_naive": -4.36
   },
   {
    "h": 5,
-   "n": 100,
+   "n": 110,
    "test_model_err": 3.0629,
    "test_coverage": 0.7988,
-   "model_err": 3.731,
-   "naive_err": 3.602,
-   "coverage": 0.81,
-   "direction_acc": 0.37,
-   "skill_vs_naive": -3.58
+   "model_err": 3.699,
+   "naive_err": 3.549,
+   "coverage": 0.818,
+   "direction_acc": 0.364,
+   "skill_vs_naive": -4.23
   },
   {
    "h": 6,
-   "n": 90,
+   "n": 100,
    "test_model_err": 3.3607,
    "test_coverage": 0.7964,
-   "model_err": 3.316,
-   "naive_err": 3.187,
-   "coverage": 0.889,
+   "model_err": 3.392,
+   "naive_err": 3.248,
+   "coverage": 0.89,
    "direction_acc": 0.4,
-   "skill_vs_naive": -4.05
+   "skill_vs_naive": -4.43
   },
   {
    "h": 7,
-   "n": 80,
+   "n": 90,
    "test_model_err": 3.6253,
    "test_coverage": 0.8008,
-   "model_err": 3.63,
-   "naive_err": 3.46,
-   "coverage": 0.925,
-   "direction_acc": 0.35,
-   "skill_vs_naive": -4.91
+   "model_err": 3.679,
+   "naive_err": 3.472,
+   "coverage": 0.933,
+   "direction_acc": 0.333,
+   "skill_vs_naive": -5.96
   }
  ],
  "alerts": [],
- "updated_at": "2026-12-08T23:38:26+00:00"
+ "updated_at": "2026-12-10T03:19:36+00:00"
 }
