@@ -1,73 +1,73 @@
 {
- "n_matured": 990,
- "coverage_all": 0.764,
+ "n_matured": 1050,
+ "coverage_all": 0.759,
  "interval_level": 0.8,
  "by_horizon": [
   {
    "h": 1,
-   "n": 170,
+   "n": 180,
    "test_model_err": 1.3088,
    "test_coverage": 0.7772,
-   "model_err": 1.728,
-   "naive_err": 1.69,
-   "coverage": 0.776,
-   "direction_acc": 0.312,
-   "skill_vs_naive": -2.25
+   "model_err": 1.675,
+   "naive_err": 1.639,
+   "coverage": 0.789,
+   "direction_acc": 0.322,
+   "skill_vs_naive": -2.2
   },
   {
    "h": 2,
-   "n": 160,
+   "n": 170,
    "test_model_err": 1.9097,
    "test_coverage": 0.782,
-   "model_err": 2.813,
-   "naive_err": 2.655,
-   "coverage": 0.725,
-   "direction_acc": 0.219,
-   "skill_vs_naive": -5.95
+   "model_err": 2.752,
+   "naive_err": 2.581,
+   "coverage": 0.735,
+   "direction_acc": 0.206,
+   "skill_vs_naive": -6.63
   },
   {
    "h": 3,
-   "n": 150,
+   "n": 160,
    "test_model_err": 2.3466,
    "test_coverage": 0.7788,
-   "model_err": 3.619,
-   "naive_err": 3.405,
-   "coverage": 0.713,
-   "direction_acc": 0.273,
-   "skill_vs_naive": -6.28
+   "model_err": 3.601,
+   "naive_err": 3.366,
+   "coverage": 0.719,
+   "direction_acc": 0.256,
+   "skill_vs_naive": -6.98
   },
   {
    "h": 4,
-   "n": 140,
+   "n": 150,
    "test_model_err": 2.7264,
    "test_coverage": 0.7984,
-   "model_err": 4.032,
-   "naive_err": 3.834,
-   "coverage": 0.729,
-   "direction_acc": 0.314,
-   "skill_vs_naive": -5.16
+   "model_err": 4.038,
+   "naive_err": 3.811,
+   "coverage": 0.727,
+   "direction_acc": 0.3,
+   "skill_vs_naive": -5.96
   },
   {
    "h": 5,
-   "n": 130,
+   "n": 140,
    "test_model_err": 3.0629,
    "test_coverage": 0.7988,
-   "model_err": 4.153,
-   "naive_err": 3.942,
-   "coverage": 0.754,
-   "direction_acc": 0.315,
-   "skill_vs_naive": -5.35
+   "model_err": 4.369,
+   "naive_err": 4.128,
+   "coverage": 0.729,
+   "direction_acc": 0.293,
+   "skill_vs_naive": -5.84
   },
   {
    "h": 6,
-   "n": 120,
+   "n": 130,
    "test_model_err": 3.3607,
    "test_coverage": 0.7964,
-   "model_err": 3.858,
-   "naive_err": 3.644,
-   "coverage": 0.842,
-   "direction_acc": 0.342,
-   "skill_vs_naive": -5.87
+   "model_err": 4.158,
+   "naive_err": 3.905,
+   "coverage": 0.8,
+   "direction_acc": 0.315,
+   "skill_vs_naive": -6.48
   },
   {
    "h": 7,
@@ -82,5 +82,5 @@
   }
  ],
  "alerts": [],
- "updated_at": "2026-12-16T21:14:19+00:00"
+ "updated_at": "2026-12-17T17:58:01+00:00"
 }
